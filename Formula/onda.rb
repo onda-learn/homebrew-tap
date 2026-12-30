@@ -1,8 +1,8 @@
 class Onda < Formula
   desc "Command-line tool for your agent to work in Onda"
   homepage "https://github.com/onda-learn/onda"
-  url "https://github.com/onda-learn/onda/releases/download/v0.18.0/onda-cli-0.18.0.tgz"
-  sha256 "923d690d21698a34bd7c8cd1acc1fe180fe6864b4956e4e5fc3203b1e59f7207"
+  url "https://github.com/onda-learn/onda/releases/download/v0.19.0/onda-cli-0.19.0.tgz"
+  sha256 "cce322a358942cfcf398b321a4f7d9b67ff7391af6340d570eaa234310cd9019"
   license :cannot_represent
 
   depends_on "node"
